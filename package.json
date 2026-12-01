@@ -24,6 +24,6 @@
     "web-ext": "10.8.0"
   },
   "dependencies": {
-    "mux.js": "7.1.0"
+    "mux.js": "7.1.1"
   }
 }
